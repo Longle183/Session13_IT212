@@ -1,0 +1,9 @@
+{
+  "info": {"name": "TechNova Smart E-Shop API", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "item": [
+    {"name":"Login Manager", "request":{"method":"POST", "header":[{"key":"Content-Type","value":"application/json"}], "url":"http://localhost:8080/api/v1/auth/login", "body":{"mode":"raw","raw":"{\n  \"email\": \"manager@technova.vn\",\n  \"password\": \"123456\"\n}"}}},
+    {"name":"Public Products", "request":{"method":"GET", "url":"http://localhost:8080/api/v1/public/products"}},
+    {"name":"Create Product STAFF/MANAGER", "request":{"method":"POST", "header":[{"key":"Authorization","value":"Bearer {{token}}"},{"key":"Content-Type","value":"application/json"}], "url":"http://localhost:8080/api/v1/admin/products", "body":{"mode":"raw","raw":"{\n  \"name\": \"Samsung Galaxy S26\",\n  \"description\": \"Android smartphone\",\n  \"price\": 19990000,\n  \"stockQuantity\": 15,\n  \"imageUrl\": \"https://example.com/s26.png\",\n  \"categoryId\": 1\n}"}}},
+    {"name":"Manager Users", "request":{"method":"GET", "header":[{"key":"Authorization","value":"Bearer {{token}}"}], "url":"http://localhost:8080/api/v1/admin/users"}}
+  ]
+}
